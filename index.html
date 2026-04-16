@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LPSC Talks Explorer</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Main List View -->
+    <div id="list-view">
+      <header class="site-header">
+        <div class="container">
+          <h1 class="site-title">LPSC Talks Explorer</h1>
+          <p class="site-subtitle" id="stats-line">Loading...</p>
+        </div>
+      </header>
+
+      <section class="search-section">
+        <div class="container">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+            </svg>
+            <input type="search" id="search-input" placeholder="Search talks... (e.g., Mars water, crater, meteorite)" aria-label="Search talks">
+            <button id="search-clear" class="search-clear" aria-label="Clear search" hidden>&times;</button>
+          </div>
+          <div class="tag-filters" id="tag-filters"></div>
+        </div>
+      </section>
+
+      <main class="container">
+        <div class="results-bar" id="results-bar">
+          <span id="result-count"></span>
+          <select id="sort-select" aria-label="Sort talks">
+            <option value="session">Sort by Session</option>
+            <option value="speaker">Sort by Speaker</option>
+            <option value="duration">Sort by Duration</option>
+          </select>
+        </div>
+        <div class="talk-grid" id="talk-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <p>No talks found matching your search.</p>
+          <p class="empty-hint">Try different keywords or clear the filters.</p>
+        </div>
+      </main>
+    </div>
+
+    <!-- Detail View -->
+    <div id="detail-view" hidden>
+      <div class="detail-topbar">
+        <div class="container">
+          <a href="#" class="back-link" id="back-link">&larr; All Talks</a>
+          <span class="session-nav" id="session-nav"></span>
+        </div>
+      </div>
+
+      <article class="detail-content container">
+        <header class="talk-header">
+          <h1 id="detail-title"></h1>
+          <div class="talk-meta" id="detail-meta"></div>
+          <div class="tag-list" id="detail-tags"></div>
+        </header>
+
+        <section class="summary-card" id="detail-summary-section">
+          <h2 class="section-label">Summary</h2>
+          <p id="detail-summary"></p>
+        </section>
+
+        <section class="takeaways-card" id="detail-takeaways-section">
+          <h2 class="section-label">Key Takeaways</h2>
+          <ol id="detail-takeaways"></ol>
+        </section>
+
+        <section class="transcript-section">
+          <div class="transcript-header">
+            <h2 class="section-label">Transcript</h2>
+            <div class="view-toggle">
+              <button class="toggle-btn active" data-view="cleaned">Cleaned</button>
+              <button class="toggle-btn" data-view="original">Original</button>
+            </div>
+          </div>
+          <div class="transcript-body" id="transcript-body">
+            <div id="transcript-content"></div>
+          </div>
+          <button class="expand-btn" id="expand-btn" hidden>Show full transcript</button>
+        </section>
+
+        <section class="related-section" id="related-section">
+          <h2 class="section-label">Related Talks</h2>
+          <div class="related-grid" id="related-grid"></div>
+        </section>
+      </article>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>LPSC Talks Explorer &middot; 57th Lunar and Planetary Science Conference</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js" integrity="sha384-PCSoOZTpbkikBEtd/+uV3WNdc676i9KUf01KOA8CnJotvlx8rRrETbDuwdjqTYvt" crossorigin="anonymous">
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+[
+  {
+    "name": "Crater",
+    "count": 232
+  },
+  {
+    "name": "Moon",
+    "count": 185
+  },
+  {
+    "name": "Mars",
+    "count": 180
+  },
+  {
+    "name": "Mineralogy",
+    "count": 148
+  },
+  {
+    "name": "Spectroscopy",
+    "count": 144
+  },
+  {
+    "name": "Volcanism",
+    "count": 139
+  },
+  {
+    "name": "Water/Ice",
+    "count": 109
+  },
+  {
+    "name": "Meteorite",
+    "count": 108
+  },
+  {
+    "name": "Mission",
+    "count": 98
+  },
+  {
+    "name": "Asteroid",
+    "count": 73
+  },
+  {
+    "name": "Geomorphology",
+    "count": 71
+  },
+  {
+    "name": "Venus",
+    "count": 41
+  },
+  {
+    "name": "Perseverance",
+    "count": 36
+  },
+  {
+    "name": "Astrobiology",
+    "count": 29
+  },
+  {
+    "name": "Curiosity",
+    "count": 25
+  },
+  {
+    "name": "Early Solar System",
+    "count": 24
+  },
+  {
+    "name": "Europa",
+    "count": 20
+  },
+  {
+    "name": "Mercury",
+    "count": 17
+  },
+  {
+    "name": "Remote Sensing",
+    "count": 15
+  },
+  {
+    "name": "Comet",
+    "count": 15
+  },
+  {
+    "name": "Jupiter",
+    "count": 13
+  },
+  {
+    "name": "Sample Return",
+    "count": 9
+  },
+  {
+    "name": "Titan",
+    "count": 9
+  },
+  {
+    "name": "Pluto",
+    "count": 7
+  },
+  {
+    "name": "InSight",
+    "count": 6
+  },
+  {
+    "name": "Saturn",
+    "count": 5
+  },
+  {
+    "name": "Enceladus",
+    "count": 4
+  },
+  {
+    "name": "OSIRIS-REx",
+    "count": 2
+  },
+  {
+    "name": "Exoplanet",
+    "count": 1
+  }
+]
